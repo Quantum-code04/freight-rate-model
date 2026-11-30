@@ -1,0 +1,114 @@
+{
+  "A: train Jan-Aug / test Sep-Oct | baseline_rpm | clean": {
+    "MAE": 83.01121404065069,
+    "RMSE": 112.55976871774546,
+    "MAPE_%": 3.8344344745356467,
+    "bias_%": -0.8123694878556114,
+    "n": 9379
+  },
+  "A: train Jan-Aug / test Sep-Oct | baseline_rpm | all": {
+    "MAE": 138.62896809515922,
+    "RMSE": 638.9316396124266,
+    "MAPE_%": 6.342917272499848,
+    "bias_%": -0.8047200986296962,
+    "n": 9523
+  },
+  "A: train Jan-Aug / test Sep-Oct | ridge_log | clean": {
+    "MAE": 103.40429006423234,
+    "RMSE": 135.98992698073303,
+    "MAPE_%": 4.443878548741116,
+    "bias_%": -4.470356348061415,
+    "n": 9379
+  },
+  "A: train Jan-Aug / test Sep-Oct | ridge_log | all": {
+    "MAE": 158.5837786806051,
+    "RMSE": 648.3422614329993,
+    "MAPE_%": 6.834772873785868,
+    "bias_%": -4.465642060845671,
+    "n": 9523
+  },
+  "A: train Jan-Aug / test Sep-Oct | gbm_log_rate | clean": {
+    "MAE": 83.51589964957861,
+    "RMSE": 111.58909430854531,
+    "MAPE_%": 3.5538266398755103,
+    "bias_%": -3.527845732626153,
+    "n": 9379
+  },
+  "A: train Jan-Aug / test Sep-Oct | gbm_log_rate | all": {
+    "MAE": 138.95346570799214,
+    "RMSE": 642.3820790871616,
+    "MAPE_%": 5.972215018170178,
+    "bias_%": -3.528198630072336,
+    "n": 9523
+  },
+  "A: train Jan-Aug / test Sep-Oct | gbm_log_rpm_no_trend | clean": {
+    "MAE": 76.99635231440776,
+    "RMSE": 105.57226986920227,
+    "MAPE_%": 3.023899057871995,
+    "bias_%": -2.986418937759265,
+    "n": 9379
+  },
+  "A: train Jan-Aug / test Sep-Oct | gbm_log_rpm_no_trend | all": {
+    "MAE": 132.50561826817363,
+    "RMSE": 640.9291484685244,
+    "MAPE_%": 5.456841048572282,
+    "bias_%": -2.987788607804208,
+    "n": 9523
+  },
+  "A: train Jan-Aug / test Sep-Oct | trend_gbm (final) | clean": {
+    "MAE": 38.298934027447345,
+    "RMSE": 59.602505970920966,
+    "MAPE_%": 1.5639485150964583,
+    "bias_%": -0.5948387420747288,
+    "n": 9379
+  },
+  "A: train Jan-Aug / test Sep-Oct | trend_gbm (final) | all": {
+    "MAE": 94.35824472021433,
+    "RMSE": 631.1069920431289,
+    "MAPE_%": 4.080998679449142,
+    "bias_%": -0.5949213938800316,
+    "n": 9523
+  },
+  "A: same, NO outlier removal | trend_gbm (final) | clean": {
+    "MAE": 38.07585210374245,
+    "RMSE": 59.427450125323745,
+    "MAPE_%": 1.5577663561788508,
+    "bias_%": -0.546249834322449,
+    "n": 9379
+  },
+  "A: same, NO outlier removal | trend_gbm (final) | all": {
+    "MAE": 94.13406664844877,
+    "RMSE": 630.9796190012025,
+    "MAPE_%": 4.0753335457194195,
+    "bias_%": -0.5462478323163429,
+    "n": 9523
+  },
+  "B: train Jan-Jul / test Aug-Oct | trend_gbm (final) | clean": {
+    "MAE": 65.79292525375459,
+    "RMSE": 100.16060809163888,
+    "MAPE_%": 3.166742042181772,
+    "bias_%": -0.2617736075932378,
+    "n": 14070
+  },
+  "B: train Jan-Jul / test Aug-Oct | trend_gbm (final) | all": {
+    "MAE": 119.38990324442169,
+    "RMSE": 628.5880751737931,
+    "MAPE_%": 5.614044779840006,
+    "bias_%": -0.24545461549599223,
+    "n": 14282
+  },
+  "C: unseen 8 cities + Sep-Oct | trend_gbm (final) | clean": {
+    "MAE": 43.466968767299264,
+    "RMSE": 64.28166973114571,
+    "MAPE_%": 1.7252808461084295,
+    "bias_%": -0.9626511646372666,
+    "n": 1718
+  },
+  "C: unseen 8 cities + Sep-Oct | trend_gbm (final) | all": {
+    "MAE": 99.61105071588877,
+    "RMSE": 646.2767346328195,
+    "MAPE_%": 3.7889916035338382,
+    "bias_%": -1.1618825508345638,
+    "n": 1740
+  }
+}
